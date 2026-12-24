@@ -25,7 +25,7 @@ React, TypeScript, Vite, Tailwind CSS, FastAPI, SQLAlchemy, PostgreSQL or SQLite
 - It has not been tested on a labelled set of prescriptions yet, so there is no accuracy score.
 - Medicines are matched by exact name, so a small misreading can cause a missed match.
 - PINs are stored as plain text, which is only acceptable for a demo.
-- A pharmacist must check every result. This is a student project, not a medical device.
+- A pharmacist must check every result. This is a demo, not a medical device.
 
 ## Run it
 
@@ -55,7 +55,3 @@ npm run dev
 ```
 
 Without a `DATABASE_URL`, the backend uses a local SQLite file.
-
-## About
-
-My individual final-year B.Tech project.
