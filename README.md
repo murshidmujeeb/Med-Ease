@@ -56,6 +56,6 @@ npm run dev
 
 Without a `DATABASE_URL`, the backend uses a local SQLite file.
 
-## Credits
+## About
 
-Final-year B.Tech project by a team of four. I built the application.
+My individual final-year B.Tech project.
